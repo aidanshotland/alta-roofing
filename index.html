@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0B2545" />
+  <title>Alta Roofing Co. — Premium Roofing Across Southern California</title>
+  <meta name="description" content="Alta Roofing Co. installs premium residential & commercial roofs across Orange County, San Diego and the Inland Empire. Free inspections, 25-year workmanship warranty, licensed & insured." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="header" data-header>
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Alta Roofing Co. home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <path d="M4 16 16 6l12 10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M7 15v10h18V15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">Alta<span class="brand__co"> Roofing</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why">Why Alta</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#areas">Service Area</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+19495550142" class="header__phone">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M6.5 3.5 9 4l1 4-2 1.5a12 12 0 0 0 6.5 6.5L16 14l4 1 .5 2.5A2 2 0 0 1 18.4 20 15 15 0 0 1 4 5.6 2 2 0 0 1 6.5 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span>(949) 555-0142</span>
+        </a>
+        <a href="#quote" class="btn btn--accent btn--sm">Free quote</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <a href="#services">Services</a>
+      <a href="#why">Why Alta</a>
+      <a href="#projects">Projects</a>
+      <a href="#areas">Service Area</a>
+      <a href="#faq">FAQ</a>
+      <a href="tel:+19495550142" class="mobile-nav__phone">(949) 555-0142</a>
+      <a href="#quote" class="btn btn--accent">Get a free quote</a>
+    </nav>
+  </div>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- ============ HERO (scroll scene) ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__stage">
+        <!-- SKY layer: full photo (its sky shows through the roof cutout above the ridgeline) -->
+        <img class="hero__img hero__img--bg" src="assets/roof-hero.png" alt="Dark tile roof against a clear blue Southern California sky" fetchpriority="high" />
+
+        <!-- giant word (sits between the sky and the roof) -->
+        <h1 class="hero__word" id="hero-title" data-word aria-label="Roofing">
+          <span aria-hidden="true">Roofing</span>
+        </h1>
+
+        <!-- ROOF layer: sky cut out to transparency, so the word is hidden by the real roof silhouette -->
+        <img class="hero__img hero__img--fg" src="assets/roof.png" alt="" aria-hidden="true" />
+
+        <div class="hero__scrim" aria-hidden="true"></div>
+
+        <!-- overlay content -->
+        <div class="container hero__content">
+          <div class="hero__row">
+            <div class="hero__lead-wrap" data-hero>
+              <p class="hero__lead">
+                Premium residential &amp; commercial roofing across Orange County, San&nbsp;Diego
+                and the Inland Empire — built to outlast the California sun.
+              </p>
+              <ul class="hero__trust">
+                <li><span class="avatars" aria-hidden="true"><i></i><i></i><i></i><i></i></span> 1,200+ SoCal roofs installed</li>
+                <li class="hero__rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.9 · 312 reviews</li>
+              </ul>
+            </div>
+            <div class="hero__actions" data-hero>
+              <a href="#quote" class="btn btn--accent btn--lg">
+                Get a free quote
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a href="tel:+19495550142" class="btn btn--glass btn--lg">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M6.5 3.5 9 4l1 4-2 1.5a12 12 0 0 0 6.5 6.5L16 14l4 1 .5 2.5A2 2 0 0 1 18.4 20 15 15 0 0 1 4 5.6 2 2 0 0 1 6.5 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                (949) 555-0142
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRUST STRIP ============ -->
+    <section class="stats" aria-label="Company highlights">
+      <div class="container stats__grid">
+        <div class="stat reveal">
+          <span class="stat__num"><span data-count="1200" data-suffix="+">0</span></span>
+          <span class="stat__label">Roofs installed since 2009</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num"><span data-count="25" data-suffix="yr">0</span></span>
+          <span class="stat__label">Workmanship warranty</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num"><span data-count="4.9" data-decimals="1">0</span><span class="stat__star">★</span></span>
+          <span class="stat__label">Average customer rating</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num"><span data-count="100" data-suffix="%">0</span></span>
+          <span class="stat__label">Licensed, bonded &amp; insured</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">What we do</p>
+          <h2 class="section__title" id="services-title">
+            Complete roofing, <em>done right</em> the first time
+          </h2>
+          <p class="section__lead">
+            From a single leak to a full commercial re-roof, one licensed crew handles the whole job —
+            no subcontractor guesswork.
+          </p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 11 12 4l9 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10v9h14v-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Roof Replacement</h3>
+            <p>Complete tear-off and re-roof with premium underlayment, ventilation and manufacturer-certified shingles.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="m14 3 2 4-3 3 3 3-2 4M4 20l7-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Repairs &amp; Leaks</h3>
+            <p>Fast, same-week diagnosis and repair of leaks, storm damage and failing flashing before it spreads.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 8c3-2 6-2 9 0s6 2 9 0M3 13c3-2 6-2 9 0s6 2 9 0M3 18c3-2 6-2 9 0s6 2 9 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Tile &amp; Slate</h3>
+            <p>Clay, concrete and natural slate — the classic Southern California roofline, installed to last decades.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="12" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <h3>Flat &amp; Commercial</h3>
+            <p>TPO, foam and single-ply systems engineered for low-slope and commercial buildings across the region.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Solar-Ready Roofing</h3>
+            <p>Roofs prepped and reinforced for solar, so your panels go on a surface that won't need redoing.</p>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 3 4 6v6c0 5 3.5 7.5 8 9 4.5-1.5 8-4 8-9V6l-8-3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Inspections &amp; Care</h3>
+            <p>Free 21-point roof inspection and maintenance plans that catch small problems before they get expensive.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY / CRAFTSMANSHIP ============ -->
+    <section class="section why" id="why" aria-labelledby="why-title">
+      <div class="container why__grid">
+        <div class="why__media reveal">
+          <div class="why__photo" role="img" aria-label="Alta Roofing crew installing tile on a residential roof"></div>
+          <div class="why__chip">
+            <span class="why__chip-num">CA&nbsp;Lic.&nbsp;#1098342</span>
+            <span class="why__chip-label">Bonded &amp; fully insured</span>
+          </div>
+        </div>
+
+        <div class="why__content">
+          <p class="eyebrow reveal">Why homeowners choose Alta</p>
+          <h2 class="section__title reveal" id="why-title">
+            Craftsmanship you can <em>stand under</em>
+          </h2>
+          <p class="section__lead reveal">
+            We've been roofing Southern California homes since 2009. No high-pressure sales, no surprise
+            change orders — just a clean, honest install from a crew that treats your home like their own.
+          </p>
+
+          <ul class="feature-list">
+            <li class="reveal">
+              <span class="feature-list__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <div><strong>One accountable crew.</strong> The team that quotes your roof is the team that builds it — never a rotating cast of subs.</div>
+            </li>
+            <li class="reveal">
+              <span class="feature-list__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <div><strong>Transparent, itemized quotes.</strong> You see every line — materials, labor, warranty — before we lift a shingle.</div>
+            </li>
+            <li class="reveal">
+              <span class="feature-list__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <div><strong>Built for SoCal weather.</strong> Sun, marine air and Santa&nbsp;Ana winds — we spec every roof for the conditions it actually faces.</div>
+            </li>
+            <li class="reveal">
+              <span class="feature-list__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4 10-10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <div><strong>Spotless cleanup, guaranteed.</strong> We magnet-sweep every job site — your yard leaves cleaner than we found it.</div>
+            </li>
+          </ul>
+
+          <a href="#quote" class="btn btn--dark btn--lg reveal">Book a free inspection</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">How it works</p>
+          <h2 class="section__title" id="process-title">Four steps, <em>zero surprises</em></h2>
+        </header>
+        <ol class="steps" data-steps>
+          <li class="step">
+            <span class="step__bar" aria-hidden="true"></span>
+            <span class="step__num">01</span>
+            <h3>Free inspection</h3>
+            <p>We climb up, document everything with photos, and tell you honestly what your roof needs.</p>
+          </li>
+          <li class="step">
+            <span class="step__bar" aria-hidden="true"></span>
+            <span class="step__num">02</span>
+            <h3>Transparent quote</h3>
+            <p>A clear, itemized proposal with material options and financing — no pressure, no fine print.</p>
+          </li>
+          <li class="step">
+            <span class="step__bar" aria-hidden="true"></span>
+            <span class="step__num">03</span>
+            <h3>Expert installation</h3>
+            <p>Our licensed crew installs on schedule, protects your property, and keeps the site clean daily.</p>
+          </li>
+          <li class="step">
+            <span class="step__bar" aria-hidden="true"></span>
+            <span class="step__num">04</span>
+            <h3>Walkthrough &amp; warranty</h3>
+            <p>We review the finished roof with you and register your 25-year workmanship warranty.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section__head section__head--split reveal">
+          <div>
+            <p class="eyebrow">Recent work</p>
+            <h2 class="section__title" id="projects-title">Roofs we're <em>proud of</em></h2>
+          </div>
+          <a href="#quote" class="btn btn--ghost">Start your project</a>
+        </header>
+
+        <div class="gallery">
+          <figure class="shot shot--tall reveal" data-img="1">
+            <figcaption><span>Tile re-roof</span> Newport Beach, CA</figcaption>
+          </figure>
+          <figure class="shot reveal" data-img="2">
+            <figcaption><span>Architectural shingle</span> Irvine, CA</figcaption>
+          </figure>
+          <figure class="shot reveal" data-img="3">
+            <figcaption><span>Flat / TPO commercial</span> Santa Ana, CA</figcaption>
+          </figure>
+          <figure class="shot reveal" data-img="4">
+            <figcaption><span>Standing-seam metal</span> Carlsbad, CA</figcaption>
+          </figure>
+          <figure class="shot shot--wide reveal" data-img="5">
+            <figcaption><span>Full residential replacement</span> Pasadena, CA</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section testimonials" aria-labelledby="tst-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Homeowner reviews</p>
+          <h2 class="section__title" id="tst-title">Trusted across <em>Southern California</em></h2>
+        </header>
+        <div class="quotes">
+          <figure class="quote reveal">
+            <div class="quote__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>Alta replaced our tile roof in three days and the crew was spotless. The quote was exactly what we paid — no games. It's the first contractor I've genuinely wanted to recommend.</blockquote>
+            <figcaption><span class="quote__ava" aria-hidden="true">DM</span><span><strong>Diana&nbsp;M.</strong>Newport Beach, CA</span></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <div class="quote__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>We had a leak two days before the first winter storm. Alta came out same-day, found it, and had us watertight by the weekend. Lifesavers, honestly.</blockquote>
+            <figcaption><span class="quote__ava" aria-hidden="true">RC</span><span><strong>Ramon&nbsp;C.</strong>Riverside, CA</span></figcaption>
+          </figure>
+          <figure class="quote reveal">
+            <div class="quote__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>Managed a re-roof on our retail building with almost no disruption to business. Professional from the first inspection to the final walkthrough. Would hire again.</blockquote>
+            <figcaption><span class="quote__ava" aria-hidden="true">SP</span><span><strong>Sarah&nbsp;P.</strong>Santa Ana, CA</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICE AREAS ============ -->
+    <section class="section areas" id="areas" aria-labelledby="areas-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Where we work</p>
+          <h2 class="section__title" id="areas-title">Serving <em>all of Southern California</em></h2>
+          <p class="section__lead">Based in Orange County, roofing homes and businesses from the coast to the Inland Empire.</p>
+        </header>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Irvine</span><span>Newport Beach</span><span>Huntington Beach</span><span>Anaheim</span><span>Santa Ana</span><span>San Diego</span><span>Carlsbad</span><span>Oceanside</span><span>Riverside</span><span>Temecula</span><span>Long Beach</span><span>Pasadena</span>
+          <span>Irvine</span><span>Newport Beach</span><span>Huntington Beach</span><span>Anaheim</span><span>Santa Ana</span><span>San Diego</span><span>Carlsbad</span><span>Oceanside</span><span>Riverside</span><span>Temecula</span><span>Long Beach</span><span>Pasadena</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <div class="faq__intro reveal">
+          <p class="eyebrow">Questions</p>
+          <h2 class="section__title" id="faq-title">Good to <em>know</em></h2>
+          <p class="section__lead">Still have a question? Call us at <a href="tel:+19495550142">(949) 555-0142</a> — a real person answers.</p>
+        </div>
+
+        <div class="accordion">
+          <div class="acc reveal">
+            <button class="acc__q" aria-expanded="false">
+              How much does a new roof cost in Southern California?
+              <span class="acc__icon" aria-hidden="true"></span>
+            </button>
+            <div class="acc__a"><p>Most residential re-roofs run between $8,000 and $30,000 depending on size, pitch and material. We give you an itemized, no-obligation quote after a free inspection so there are no surprises.</p></div>
+          </div>
+          <div class="acc reveal">
+            <button class="acc__q" aria-expanded="false">
+              How long does a roof replacement take?
+              <span class="acc__icon" aria-hidden="true"></span>
+            </button>
+            <div class="acc__a"><p>A typical single-family home takes 2–4 working days. Larger tile or slate roofs may take a little longer. We give you a firm schedule up front and stick to it.</p></div>
+          </div>
+          <div class="acc reveal">
+            <button class="acc__q" aria-expanded="false">
+              Are you licensed and insured?
+              <span class="acc__icon" aria-hidden="true"></span>
+            </button>
+            <div class="acc__a"><p>Yes — Alta Roofing Co. is a licensed California C-39 roofing contractor (Lic. #1098342), fully bonded and carrying general liability and workers' compensation insurance. We're happy to share certificates before we start.</p></div>
+          </div>
+          <div class="acc reveal">
+            <button class="acc__q" aria-expanded="false">
+              What warranty do you offer?
+              <span class="acc__icon" aria-hidden="true"></span>
+            </button>
+            <div class="acc__a"><p>Every installation is backed by our 25-year workmanship warranty, on top of the manufacturer's material warranty (up to 50 years on select systems).</p></div>
+          </div>
+          <div class="acc reveal">
+            <button class="acc__q" aria-expanded="false">
+              Do you offer financing?
+              <span class="acc__icon" aria-hidden="true"></span>
+            </button>
+            <div class="acc__a"><p>We do. We partner with several lenders to offer flexible monthly payment plans, including options with no money down for qualified homeowners. Ask about it during your free quote.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUOTE / CTA ============ -->
+    <section class="cta-quote" id="quote" aria-labelledby="quote-title">
+      <div class="container quote__grid">
+        <div class="quote__pitch reveal">
+          <p class="eyebrow eyebrow--light">Free, no-obligation</p>
+          <h2 class="quote__title" id="quote-title">Get your roof <em>quote</em> today</h2>
+          <p class="quote__lead">Tell us about your project and we'll schedule a free inspection — usually within 48 hours.</p>
+          <ul class="quote__points">
+            <li><span aria-hidden="true">✓</span> Free 21-point roof inspection</li>
+            <li><span aria-hidden="true">✓</span> Itemized, honest pricing</li>
+            <li><span aria-hidden="true">✓</span> Financing available · No pressure</li>
+          </ul>
+          <a href="tel:+19495550142" class="quote__call">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M6.5 3.5 9 4l1 4-2 1.5a12 12 0 0 0 6.5 6.5L16 14l4 1 .5 2.5A2 2 0 0 1 18.4 20 15 15 0 0 1 4 5.6 2 2 0 0 1 6.5 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            (949) 555-0142
+          </a>
+        </div>
+
+        <form class="quote__form reveal" id="quoteForm" novalidate>
+          <div class="field">
+            <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" autocomplete="name" required placeholder="Jane Doe" />
+            <small class="err" data-err></small>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="phone">Phone <span class="req" aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="(949) 555-0000" inputmode="tel" />
+              <small class="err" data-err></small>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="jane@email.com" inputmode="email" />
+              <small class="err" data-err></small>
+            </div>
+          </div>
+          <div class="field">
+            <label for="service">What do you need?</label>
+            <div class="select-wrap">
+              <select id="service" name="service">
+                <option>Roof replacement</option>
+                <option>Roof repair / leak</option>
+                <option>Tile or slate roofing</option>
+                <option>Flat / commercial roofing</option>
+                <option>Solar-ready roofing</option>
+                <option>Inspection / not sure yet</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Project details</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us about your roof, its age, any leaks, and your city…"></textarea>
+          </div>
+          <button type="submit" class="btn btn--accent btn--lg btn--block" id="submitBtn">
+            <span class="btn__label">Request my free quote</span>
+            <span class="btn__spinner" aria-hidden="true"></span>
+          </button>
+          <p class="quote__disclaimer">By submitting, you agree to be contacted about your project. We never share your info.</p>
+
+          <div class="form-success" id="formSuccess" hidden>
+            <span class="form-success__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4 10-10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <h3>Thanks — request received!</h3>
+            <p>A member of the Alta team will reach out within one business day to schedule your free inspection.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#top" class="brand brand--footer">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="26" height="26" fill="none"><path d="M4 16 16 6l12 10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 15v10h18V15" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="brand__text">Alta<span class="brand__co"> Roofing</span></span>
+        </a>
+        <p>Premium residential &amp; commercial roofing across Southern California since 2009.</p>
+        <p class="footer__lic">CA Lic. #1098342 · C-39 Roofing · Bonded &amp; Insured</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Services</h4>
+        <a href="#services">Roof replacement</a>
+        <a href="#services">Repairs &amp; leaks</a>
+        <a href="#services">Tile &amp; slate</a>
+        <a href="#services">Flat &amp; commercial</a>
+        <a href="#services">Inspections</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="#why">Why Alta</a>
+        <a href="#projects">Projects</a>
+        <a href="#areas">Service area</a>
+        <a href="#faq">FAQ</a>
+        <a href="#quote">Free quote</a>
+      </div>
+
+      <div class="footer__col footer__contact">
+        <h4>Get in touch</h4>
+        <a href="tel:+19495550142">(949) 555-0142</a>
+        <a href="mailto:hello@altaroofing.example">hello@altaroofing.example</a>
+        <p>1420 Skyline Ave, Suite 200<br>Irvine, CA 92614</p>
+        <p class="footer__hours">Mon–Sat · 7am–6pm</p>
+      </div>
+    </div>
+    <div class="container footer__bar">
+      <p>© <span id="year">2026</span> Alta Roofing Co. All rights reserved.</p>
+      <p class="footer__note">Demo site · placeholder brand &amp; imagery</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
